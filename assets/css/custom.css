@@ -39,9 +39,8 @@ body {
 
 .pub-indent {
     margin-left: 12px;
-    font-weight: lighter;
 }
 
 .title {
-  font-weight: normal;
+  font-weight: bolder;
 }
